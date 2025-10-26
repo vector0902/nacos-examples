@@ -9,9 +9,11 @@ import org.springframework.web.bind.annotation.RestController;
 @Controller
 public class Controller1 {
 
-    @RequestMapping("/test")
+    @RequestMapping("/r1")
     @ResponseBody
     String test(){
-        return "test1";
+        return "r1";
     }
 }
+
+// http://localhost:9090/r1
