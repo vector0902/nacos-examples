@@ -17,11 +17,13 @@ public class DefaultService implements DemoService {
 
     public String sayName(String name) {
         RpcContext rpcContext = RpcContext.getContext();
-        return String.format("Service [name :%s , port : %d] %s(\"%s\") : Hello,%s",
+        String ret = String.format("Service [name :%s , port : %d] %s(\"%s\") : Hello,%s",
                 serviceName,
                 rpcContext.getLocalPort(),
                 rpcContext.getMethodName(),
                 name,
                 name);
+        System.out.println("handle request "+name);
+        return ret;
     }
 }
