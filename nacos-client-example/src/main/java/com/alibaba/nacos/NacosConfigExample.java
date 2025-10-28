@@ -62,11 +62,11 @@ public class NacosConfigExample {
         LOGGER.info("updateConfig: {}", updateConfig);
         wait2Sync();
         // 删除配置
-        boolean removeConfig = configService.removeConfig(dataId, group);
-        LOGGER.info("removeConfig: {}", removeConfig);
-        wait2Sync();
-        config = configService.getConfig(dataId, group, 5000);
-        LOGGER.info("getConfig: {}", config);
+        // boolean removeConfig = configService.removeConfig(dataId, group);
+        // LOGGER.info("removeConfig: {}", removeConfig);
+        // wait2Sync();
+        // config = configService.getConfig(dataId, group, 5000);
+        // LOGGER.info("getConfig: {}", config);
     }
 
     private static void wait2Sync() {

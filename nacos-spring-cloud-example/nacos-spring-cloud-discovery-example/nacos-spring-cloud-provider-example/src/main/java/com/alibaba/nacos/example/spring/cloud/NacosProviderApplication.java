@@ -23,7 +23,9 @@ public class NacosProviderApplication {
 	class EchoController {
 		@RequestMapping(value = "/echo/{string}", method = RequestMethod.GET)
 		public String echo(@PathVariable String string) {
-			return "Hello Nacos Discovery " + string;
+			String ret = "Hello Nacos Discovery " + string;
+			System.out.println("return: "+ret);
+			return ret;
 		}
 	}
 }
